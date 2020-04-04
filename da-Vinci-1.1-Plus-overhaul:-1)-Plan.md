@@ -17,7 +17,13 @@
 
 For the CPU I was going to stick with Arduino 2650 Mega either in a RAMPS board or the MKS L Gen board. I will be running Marlin on it. Then there's the choice of stepper driver ... which?
 
-2 - Leave the Bowden mechanism for the extruder unchanged. There is a sensor board that might be interesting to re-use and there is almost everything for a second extruder already in place. For the second extruder we'd install a similar stepper motor plus Bowden gears and tube.
+Is going to a M3 or faster processor better?
+
+2 - Leave the drive mechanism for the extruder unchanged. There is a sensor board that might be interesting to re-use and there is almost everything for a second extruder already in place. 
+
+It may be wise for the dual extruder to use two new identical steppers and drive mechanisms.
+
+Is going direct drive a remote possibility here? Is it worth it? Anyone do it? Can we do dual direct drive?
 
 3 - The entire hotend would be replaced with a newly printed part for one or two extruders. I expect one radial (blower) fan and one axial (case fan) will be required. We should be able to reuse the existing wiring harness for the dual setup.
 
