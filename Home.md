@@ -5,7 +5,7 @@ Using the overhaul of 10 da Vinci 1.1 Plus printers, my goal is to have a fairly
 ## da Vinci 1.1 Plus Overhaul
 1. [Plan](da-Vinci-1.1-Plus-overhaul:1)-Plan)
 2. [Parts(da-Vinci-1.1-Plus-overhaul:-2)-Bill-O'-Materials)
-2. [Parts(da-Vinci-1.1-Plus-overhaul:-3)-Shopping)
+2. [Preparing](da-Vinci-1.1-Plus-overhaul:-3\)-Preparing-\&-Tools)
 
 
 
