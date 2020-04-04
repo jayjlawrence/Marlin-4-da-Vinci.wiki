@@ -5,7 +5,7 @@ Using the overhaul of 10 da Vinci 1.1 Plus printers, my goal is to have a fairly
 ## da Vinci 1.1 Plus Overhaul
 1. [The Plan](https://github.com/jayjlawrence/Marlin-4-da-Vinci/wiki/da-Vinci-1.1-Plus-overhaul-%7C-1.-The-Plan)
 2. [Bill O'Material](https://github.com/jayjlawrence/Marlin-4-da-Vinci/wiki/da-Vinci-1.1-Plus-overhaul-%7C-2.-Bill-O'Materials)
-2. [Preparing](da-Vinci-1.1-Plus-overhaul:-3\)-Preparing-\&-Tools)
+2. [Shopping & Tools](https://github.com/jayjlawrence/Marlin-4-da-Vinci/wiki/da-Vinci-1.1-Plus-overhaul-%7C-3.-Shopping-&-Tools)
 
 
 
