@@ -1,6 +1,6 @@
-= Shopping List
+# Shopping List
 
-== Single Extruder Overall
+## Single Extruder Overall
 
 * 1 x MKS Gen L v1.0 board
 * 4 x TMC2208 or TMC2209 drivers
@@ -10,7 +10,7 @@
 * 1 x MK8 hot end (assembled)
 * 1 x Raspberry Pi
 
-== Dual Extruder Adds ...
+## Dual Extruder Adds ...
 
 * 2 x MK8 extruder drive assemblies
 * 2 x Numa 17 stepper
